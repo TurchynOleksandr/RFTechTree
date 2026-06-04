@@ -6,7 +6,7 @@
       {
         "id": "25b90c87d78dd981",
         "type": "tabs",
-        "dimension": 43.210659898477154,
+        "dimension": 43.03691275167785,
         "children": [
           {
             "id": "9d1e955a18cbfda3",
@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Дерево технологій/Вакансії/RF DOU/Radio Frequency Intern.md",
+                "file": "Дерево технологій/Технології/MAC.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Radio Frequency Intern"
+              "title": "MAC"
             }
           }
         ]
@@ -27,7 +27,7 @@
       {
         "id": "a9c2cbeefab0bbc1",
         "type": "tabs",
-        "dimension": 56.789340101522846,
+        "dimension": 56.963087248322154,
         "children": [
           {
             "id": "8726a9a7d9a62806",
@@ -220,6 +220,11 @@
   },
   "active": "8726a9a7d9a62806",
   "lastOpenFiles": [
+    "Дерево технологій/Технології/MAC.md",
+    "Дерево технологій/Технології/PHY.md",
+    "Дерево технологій/Вакансії/🟧/Middle Embedded Engineer.md",
+    "Дерево технологій/Вакансії/🟧/~ Hardware and Electronics Engineer.md",
+    "index.md",
     "Дерево технологій/Вакансії/RF DOU/Radio Frequency Intern.md",
     "Дерево технологій/Компанії/SQUAD.md",
     "Дерево технологій/Технології/Авіоніка.md",
@@ -241,11 +246,6 @@
     "Дерево технологій/Технології/Комп'ютерні мережі.md",
     "Дерево технологій/Компанії/Окремий спеціальний центр електронної підтримки.md",
     "Дерево технологій/Вакансії/RF DOU/Radio Frequency Engineer.md",
-    "Дерево технологій/Технології/Спури.md",
-    "Дерево технологій/Компанії/Phantom Defense.md",
-    "Дерево технологій/Вакансії/RF DOU/RF Engineer(Ajax Systems).md",
-    "Дерево технологій/Технології/Безехова камера.md",
-    "Дерево технологій/Технології/RED-FCC.md",
     "Калібрування SOLT",
     "SI",
     "Без назви.canvas",
